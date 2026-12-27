@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Conda
+.conda/
+
+# Data: never commit raw or processed dataset payloads
+data/raw/
+data/processed/
+data/**/images/
+data/**/videos/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.mp4
+*.avi
+
+# Model artifacts and experiment outputs
+*.pt
+*.pth
+*.onnx
+*.engine
+checkpoints/
+runs/
+outputs/
+results/
+logs/
+wandb/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
